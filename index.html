@@ -1,0 +1,244 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Edil 360 - Costruzioni e Ristrutturazioni</title>
+    <meta name="description" content="Edil 360 - Impresa edile specializzata in costruzioni, ristrutturazioni e progettazione a 360 gradi.">
+    
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
+    
+    <!-- FontAwesome per le icone -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
+    <!-- Custom CSS -->
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- Navigazione (Sticky Header) -->
+    <header id="main-header">
+        <div class="container nav-container">
+            <a href="#" class="logo-link">
+                <!-- Il logo verrà iniettato qui da JS -->
+                <img id="logo-header" src="" alt="Edil 360 Logo">
+            </a>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#chi-siamo">Chi Siamo</a></li>
+                    <li><a href="#portfolio">Progetti</a></li>
+                    <li><a href="#prima-dopo">Prima vs Dopo</a></li>
+                    <li><a href="#contatti" class="btn btn-primary btn-small">Preventivo</a></li>
+                </ul>
+                <div class="mobile-menu-icon" id="mobile-menu-icon">
+                    <i class="fas fa-bars"></i>
+                </div>
+            </nav>
+        </div>
+    </header>
+
+    <!-- Mobile Navigation Overlay -->
+    <div class="mobile-menu-overlay" id="mobile-menu-overlay">
+        <div class="close-menu" id="close-menu"><i class="fas fa-times"></i></div>
+        <ul class="mobile-nav-links">
+            <li><a href="#chi-siamo" class="mobile-link">Chi Siamo</a></li>
+            <li><a href="#portfolio" class="mobile-link">Progetti</a></li>
+            <li><a href="#prima-dopo" class="mobile-link">Prima vs Dopo</a></li>
+            <li><a href="#contatti" class="mobile-link">Preventivo</a></li>
+        </ul>
+    </div>
+
+    <!-- Hero Section -->
+    <section id="hero" class="hero-section">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <h1 id="hero-title" class="fade-in-up">Caricamento titolo...</h1>
+            <p id="hero-subtitle" class="fade-in-up delay-1">Caricamento sottotitolo...</p>
+            <a href="#contatti" id="hero-btn" class="btn btn-primary btn-large fade-in-up delay-2">Caricamento...</a>
+        </div>
+    </section>
+
+    <!-- Chi Siamo & Servizi -->
+    <section id="chi-siamo" class="section bg-light">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2 id="about-title">Chi Siamo</h2>
+                <div class="heading-underline"></div>
+            </div>
+            <div class="about-content">
+                <p id="about-text" class="lead-text text-center text-muted">Caricamento informazioni...</p>
+            </div>
+
+            <!-- Features / Servizi -->
+            <div class="features-grid mt-5" id="services-container">
+                <!-- I servizi verranno generati dinamicamente da app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Portfolio / Progetti -->
+    <section id="portfolio" class="section">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2 id="portfolio-title">I Nostri Lavori</h2>
+                <div class="heading-underline"></div>
+                <p id="portfolio-subtitle" class="text-muted mt-2">Caricamento...</p>
+            </div>
+            
+            <div class="portfolio-grid" id="portfolio-gallery">
+                <!-- Le immagini dei progetti verranno generate dinamicamente da app.js -->
+            </div>
+        </div>
+    </section>
+
+    <!-- Prima e Dopo (Image Slider) -->
+    <section id="prima-dopo" class="section bg-dark text-white">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2 id="pd-title">Prima e Dopo</h2>
+                <div class="heading-underline bg-primary"></div>
+                <p id="pd-text" class="mt-2">Caricamento...</p>
+            </div>
+
+            <div class="comparison-container mt-4" id="pd-carousel-container">
+                <button id="pd-prev" class="carousel-btn prev-btn" aria-label="Precedente"><i class="fas fa-chevron-left"></i></button>
+                
+                <div class="image-comparison" id="pd-comparison-wrap">
+                    <!-- Immagine DOPO (sotto) -->
+                    <img id="pd-img-after" src="" alt="Dopo il lavoro">
+                    
+                    <!-- Contenitore immagine PRIMA (sopra, tagliata via dal resize) -->
+                    <div class="img-comp-overlay" id="img-comp-overlay">
+                        <img id="pd-img-before" src="" alt="Prima del lavoro">
+                    </div>
+                    
+                    <!-- Slider Handle -->
+                    <div class="img-comp-slider" id="img-comp-slider">
+                        <i class="fas fa-arrows-alt-h text-dark"></i>
+                    </div>
+                </div>
+
+                <button id="pd-next" class="carousel-btn next-btn" aria-label="Successivo"><i class="fas fa-chevron-right"></i></button>
+                
+                <p id="pd-desc" class="text-center mt-3 comparison-desc">Caricamento...</p>
+                <div id="pd-dots" class="carousel-dots mt-2 text-center"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contatti e Preventivo -->
+    <section id="contatti" class="section bg-light">
+        <div class="container">
+            <div class="section-heading text-center">
+                <h2 id="contact-title">Richiedi un Preventivo</h2>
+                <div class="heading-underline"></div>
+                <p id="contact-subtitle" class="text-muted mt-2">Caricamento...</p>
+            </div>
+
+            <div class="contact-wrapper mt-5">
+                <!-- Info Contatti -->
+                <div class="contact-info card">
+                    <h3>I Nostri Recapiti</h3>
+                    <ul class="contact-list">
+                        <li>
+                            <i class="fas fa-map-marker-alt text-primary"></i>
+                            <div>
+                                <strong>Indirizzo</strong>
+                                <span id="info-address">...</span>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-phone-alt text-primary"></i>
+                            <div>
+                                <strong>Telefono</strong>
+                                <a href="#" id="info-phone">...</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-envelope text-primary"></i>
+                            <div>
+                                <strong>Email</strong>
+                                <a href="#" id="info-email">...</a>
+                            </div>
+                        </li>
+                        <li>
+                            <i class="fas fa-clock text-primary"></i>
+                            <div>
+                                <strong>Orari</strong>
+                                <span id="info-hours">...</span>
+                            </div>
+                        <li>
+                            <i class="fab fa-instagram text-primary"></i>
+                            <div>
+                                <strong>Instagram</strong>
+                                <a href="#" id="info-instagram" target="_blank">Seguici su Instagram</a>
+                            </div>
+                        </li>
+                    </ul>
+                    <a href="#" id="btn-whatsapp" class="btn btn-success btn-full mt-3" target="_blank">
+                        <i class="fab fa-whatsapp"></i> Contattaci su WhatsApp
+                    </a>
+                </div>
+
+                <!-- Form Preventivo -->
+                <div class="contact-form-container card">
+                    <form id="quoteForm" action="mailto:info@edil360.it" method="GET" enctype="text/plain">
+                        <div class="form-group">
+                            <label for="nome">Nome Cognome o Azienda *</label>
+                            <input type="text" id="nome" name="Nome" required placeholder="Inserisci il tuo nome">
+                        </div>
+                        <div class="form-group grid-2">
+                            <div>
+                                <label for="email">Email *</label>
+                                <input type="email" id="email" name="Email" required placeholder="Scrivi la tua email">
+                            </div>
+                            <div>
+                                <label for="tel">Telefono *</label>
+                                <input type="tel" id="tel" name="Telefono" required placeholder="Il tuo recapito telefonico">
+                            </div>
+                        </div>
+                        <div class="form-group">
+                            <label for="messaggio">Descrizione Lavoro Requisiti *</label>
+                            <textarea id="messaggio" name="Messaggio" rows="5" required placeholder="Descrivi brevemente il progetto di cui hai bisogno..."></textarea>
+                        </div>
+                        <button type="submit" class="btn btn-primary btn-full btn-large">Invia Richiesta Preventivo <i class="fas fa-paper-plane ml-1"></i></button>
+                    </form>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Lightbox/Modal per le Gallerie Progetti -->
+    <div id="project-modal" class="modal-overlay">
+        <div class="modal-content">
+            <span class="close-modal" id="close-modal"><i class="fas fa-times"></i></span>
+            <div class="modal-gallery">
+                <img id="modal-image" src="" alt="Galleria Progetto">
+                <button id="modal-prev" class="modal-btn prev-btn"><i class="fas fa-chevron-left"></i></button>
+                <button id="modal-next" class="modal-btn next-btn"><i class="fas fa-chevron-right"></i></button>
+            </div>
+            <div class="modal-info">
+                <h3 id="modal-title">Titolo</h3>
+                <p id="modal-desc">Descrizione</p>
+                <div id="modal-counter" class="modal-counter">1 / 1</div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Footer -->
+    <footer class="main-footer">
+        <div class="container text-center">
+            <p>&copy; <span id="current-year"></span> Edil 360. Tutti i diritti riservati.</p>
+        </div>
+    </footer>
+
+
+    <!-- Caricamento Dati Utente -->
+    <script src="dati.js"></script>
+    <!-- Logica Sottostante Sito -->
+    <script src="app.js"></script>
+</body>
+</html>
