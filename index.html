@@ -1,22 +1,27 @@
 <!DOCTYPE html>
 <html lang="it">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Edil 360 - Costruzioni e Ristrutturazioni</title>
-    <meta name="description" content="Edil 360 - Impresa edile specializzata in costruzioni, ristrutturazioni e progettazione a 360 gradi.">
-    
+    <meta name="description"
+        content="Edil 360 - Impresa edile specializzata in costruzioni, ristrutturazioni e progettazione a 360 gradi.">
+
     <!-- Google Fonts -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@300;400;500;700&display=swap" rel="stylesheet">
-    
+    <link
+        href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600;800&family=Roboto:wght@300;400;500;700&display=swap"
+        rel="stylesheet">
+
     <!-- FontAwesome per le icone -->
     <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
-    
+
     <!-- Custom CSS -->
     <link rel="stylesheet" href="style.css">
 </head>
+
 <body>
 
     <!-- Navigazione (Sticky Header) -->
@@ -87,7 +92,7 @@
                 <div class="heading-underline"></div>
                 <p id="portfolio-subtitle" class="text-muted mt-2">Caricamento...</p>
             </div>
-            
+
             <div class="portfolio-grid" id="portfolio-gallery">
                 <!-- Le immagini dei progetti verranno generate dinamicamente da app.js -->
             </div>
@@ -104,25 +109,27 @@
             </div>
 
             <div class="comparison-container mt-4" id="pd-carousel-container">
-                <button id="pd-prev" class="carousel-btn prev-btn" aria-label="Precedente"><i class="fas fa-chevron-left"></i></button>
-                
+                <button id="pd-prev" class="carousel-btn prev-btn" aria-label="Precedente"><i
+                        class="fas fa-chevron-left"></i></button>
+
                 <div class="image-comparison" id="pd-comparison-wrap">
                     <!-- Immagine DOPO (sotto) -->
                     <img id="pd-img-after" src="" alt="Dopo il lavoro">
-                    
+
                     <!-- Contenitore immagine PRIMA (sopra, tagliata via dal resize) -->
                     <div class="img-comp-overlay" id="img-comp-overlay">
                         <img id="pd-img-before" src="" alt="Prima del lavoro">
                     </div>
-                    
+
                     <!-- Slider Handle -->
                     <div class="img-comp-slider" id="img-comp-slider">
                         <i class="fas fa-arrows-alt-h text-dark"></i>
                     </div>
                 </div>
 
-                <button id="pd-next" class="carousel-btn next-btn" aria-label="Successivo"><i class="fas fa-chevron-right"></i></button>
-                
+                <button id="pd-next" class="carousel-btn next-btn" aria-label="Successivo"><i
+                        class="fas fa-chevron-right"></i></button>
+
                 <p id="pd-desc" class="text-center mt-3 comparison-desc">Caricamento...</p>
                 <div id="pd-dots" class="carousel-dots mt-2 text-center"></div>
             </div>
@@ -185,7 +192,7 @@
 
                 <!-- Form Preventivo -->
                 <div class="contact-form-container card">
-                    <form id="quoteForm" action="mailto:info@edil360.it" method="GET" enctype="text/plain">
+                    <form id="quoteForm" action="mailto:alberto.edil360@gmail.com" method="GET" enctype="text/plain">
                         <div class="form-group">
                             <label for="nome">Nome Cognome o Azienda *</label>
                             <input type="text" id="nome" name="Nome" required placeholder="Inserisci il tuo nome">
@@ -197,14 +204,17 @@
                             </div>
                             <div>
                                 <label for="tel">Telefono *</label>
-                                <input type="tel" id="tel" name="Telefono" required placeholder="Il tuo recapito telefonico">
+                                <input type="tel" id="tel" name="Telefono" required
+                                    placeholder="Il tuo recapito telefonico">
                             </div>
                         </div>
                         <div class="form-group">
                             <label for="messaggio">Descrizione Lavoro Requisiti *</label>
-                            <textarea id="messaggio" name="Messaggio" rows="5" required placeholder="Descrivi brevemente il progetto di cui hai bisogno..."></textarea>
+                            <textarea id="messaggio" name="Messaggio" rows="5" required
+                                placeholder="Descrivi brevemente il progetto di cui hai bisogno..."></textarea>
                         </div>
-                        <button type="submit" class="btn btn-primary btn-full btn-large">Invia Richiesta Preventivo <i class="fas fa-paper-plane ml-1"></i></button>
+                        <button type="submit" class="btn btn-primary btn-full btn-large">Invia Richiesta Preventivo <i
+                                class="fas fa-paper-plane ml-1"></i></button>
                     </form>
                 </div>
             </div>
@@ -241,4 +251,5 @@
     <!-- Logica Sottostante Sito -->
     <script src="app.js"></script>
 </body>
+
 </html>

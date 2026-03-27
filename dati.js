@@ -3,7 +3,7 @@ const sitoData = {
     // Qui puoi modificare tutte le informazioni di contatto dell'azienda
     contatti: {
         telefono: "+39 389 935 1567",
-        email: "preventivi@edil360.it",
+        email: "alberto.edil360@gmail.com",
         indirizzo: "Brescia - BS",
         orari: "Lun - Ven: 08:00 - 18:00",
         whatsapp: "393899351567", // Numero per il link diretto Whatsapp (senza il +)
@@ -43,80 +43,129 @@ const sitoData = {
     // L'immagine principale viene mostrata nella griglia, la "galleria" contiene le immagini extra visibili al click.
     progetti: [
         {
-            immagine: "resources/images/foto1.jpeg",
-            titolo: "Ristrutturazione Villa",
-            desc: "Rifacimento facciata e isolamento termico",
+            immagine: "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.49.jpeg",
+            titolo: "Ristrutturazione Completa",
+            desc: "Galleria del primo progetto finito",
             galleria: [
-                "resources/images/foto1.jpeg",
-                "resources/images/foto2.jpeg",
-                "resources/images/foto3.jpeg"
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.53.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.54(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.54(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.54(3).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.54(5).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.04.54.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.09(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.09(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.09(3).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.10(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.10(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.10.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.11(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.11(3).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.11(4).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.11.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.12(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.12.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.13(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.13(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.13.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(3).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(4).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(5).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(6).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16(7).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.16.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.17(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.08.17(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.48(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.49(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.49.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.54(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.54(2).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.54.jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.58(1).jpeg",
+                "resources/images/projects/p1/WhatsApp Image 2026-03-11 at 22.10.58.jpeg"
             ]
         },
         {
-            immagine: "resources/images/foto2.jpeg",
-            titolo: "Interni Moderni",
-            desc: "Nuova pavimentazione e impiantistica",
+            immagine: "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.44.jpeg",
+            titolo: "Interni d'Autore",
+            desc: "Galleria del secondo progetto finito",
             galleria: [
-                "resources/images/foto2.jpeg",
-                "resources/images/foto4.jpeg"
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.19(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.19.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.20(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.20(2).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.20(3).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.12.20.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.44.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.45(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.45(2).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.45(3).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.45(4).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.51.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(2).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(3).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(4).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(5).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52(6).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.52.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.53(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.53(2).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.53(3).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.53(4).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.53.jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.54(1).jpeg",
+                "resources/images/projects/p2/WhatsApp Image 2026-03-11 at 22.19.54.jpeg"
             ]
         },
         {
-            immagine: "resources/images/foto3.jpeg",
-            titolo: "Edilizia Commerciale",
-            desc: "Realizzazione di un nuovo negozio",
+            immagine: "resources/images/projects/p3-random/foto1.jpeg",
+            titolo: "Altri Lavori",
+            desc: "Galleria di foto varie",
             galleria: [
-                "resources/images/foto3.jpeg"
-            ]
-        },
-        {
-            immagine: "resources/images/foto4.jpeg",
-            titolo: "Zona Giorno",
-            desc: "Open space con finiture di lusso",
-            galleria: [
-                "resources/images/foto4.jpeg",
-                "resources/images/foto5.jpeg"
-            ]
-        },
-        {
-            immagine: "resources/images/foto5.jpeg",
-            titolo: "Esterni e Giardino",
-            desc: "Sistemazione area esterna e piscina",
-            galleria: [
-                "resources/images/foto5.jpeg",
-                "resources/images/foto6.jpeg"
-            ]
-        },
-        {
-            immagine: "resources/images/foto6.jpeg",
-            titolo: "Rifacimento Tetto",
-            desc: "Copertura ventilata e isolata",
-            galleria: [
-                "resources/images/foto6.jpeg",
-                "resources/images/foto1.jpeg"
+                "resources/images/projects/p3-random/foto1.jpeg",
+                "resources/images/projects/p3-random/foto2.jpeg",
+                "resources/images/projects/p3-random/foto3.jpeg",
+                "resources/images/projects/p3-random/foto4.jpeg",
+                "resources/images/projects/p3-random/foto5.jpeg",
+                "resources/images/projects/p3-random/foto6.jpeg",
+                "resources/images/projects/p3-random/foto7.jpeg",
+                "resources/images/projects/p3-random/foto8.jpeg",
+                "resources/images/projects/p3-random/foto9.jpeg",
+                "resources/images/projects/p3-random/foto10.jpeg",
+                "resources/images/projects/p3-random/foto11.jpeg",
+                "resources/images/projects/p3-random/foto12.jpeg",
+                "resources/images/projects/p3-random/foto13.jpeg"
             ]
         }
     ],
 
     // SEZIONE PRIMA E DOPO (CAROSELLO)
-    // Aggiungi più progetti per farli scorrere nel carosello.
     primaDopo: [
         {
-            primaImmagine: "resources/images/foto8.jpeg",
-            dopoImmagine: "resources/images/foto7.jpeg",
-            descrizioneLavoro: "Ristrutturazione completa zona living con abbattimento tramezzi."
+            primaImmagine: "resources/images/prima-dopo/p1-1-prima.jpeg",
+            dopoImmagine: "resources/images/prima-dopo/p1-1-dopo.jpeg",
+            descrizioneLavoro: "Progetto 1 - Ristrutturazione fase 1"
         },
         {
-            primaImmagine: "resources/images/foto10.jpeg",
-            dopoImmagine: "resources/images/foto9.jpeg",
-            descrizioneLavoro: "Rifacimento totale bagno padronale."
+            primaImmagine: "resources/images/prima-dopo/p1-2-prima.jpeg",
+            dopoImmagine: "resources/images/prima-dopo/p1-2-dopo.jpeg",
+            descrizioneLavoro: "Progetto 1 - Ristrutturazione fase 2"
+        },
+        {
+            primaImmagine: "resources/images/prima-dopo/p2-1-prima.jpeg",
+            dopoImmagine: "resources/images/prima-dopo/p2-1-dopo.jpeg",
+            descrizioneLavoro: "Progetto 2 - Trasformazione completa"
         }
     ],
 
     // IMMAGINI DI LAYOUT E LOGHI
     loghi: {
         // Logo usato nella barra in alto (su sfondo scuro o chiaro)
-        header: "resources/logo/fondo-scuro.png", // Usa fondo-scuro.png o fondo-chiaro-X.png a seconda dei gusti
+        header: "resources/logo/Logo_bianco.png", // Usa Logo_colori.png o Logo_nero.png a seconda dei gusti
         // Immagine usata come sfondo nella testata principale (Hero Section)
         sfondoHero: "resources/images/foto13.jpeg"
     }

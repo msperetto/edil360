@@ -8,25 +8,28 @@
    ========================================================================= */
 :root {
     /* Tavolozza Colori "Edilizia Premium" */
-    --color-primary: #F5A623;     /* Giallo Cantiere / Costruzioni Elegante */
+    --color-primary: #F5A623;
+    /* Giallo Cantiere / Costruzioni Elegante */
     --color-primary-dark: #cc891a;
-    --color-secondary: #1A1A1A;   /* Grigio Scuro / Antracite */
+    --color-secondary: #1A1A1A;
+    /* Grigio Scuro / Antracite */
     --color-dark: #0f0f0f;
     --color-light: #F4F6F8;
     --color-white: #FFFFFF;
     --color-text: #333333;
     --color-text-muted: #666666;
-    
-    --color-success: #25D366;     /* Verde WhatsApp */
+
+    --color-success: #25D366;
+    /* Verde WhatsApp */
 
     /* Tipografia */
     --font-primary: 'Outfit', sans-serif;
     --font-secondary: 'Roboto', sans-serif;
 
     /* Effetti e Spaziature */
-    --shadow-sm: 0 4px 6px rgba(0,0,0,0.05);
-    --shadow-md: 0 10px 30px rgba(0,0,0,0.1);
-    --shadow-lg: 0 20px 40px rgba(0,0,0,0.15);
+    --shadow-sm: 0 4px 6px rgba(0, 0, 0, 0.05);
+    --shadow-md: 0 10px 30px rgba(0, 0, 0, 0.1);
+    --shadow-lg: 0 20px 40px rgba(0, 0, 0, 0.15);
     --transition-fast: all 0.3s ease;
     --transition-smooth: all 0.5s cubic-bezier(0.25, 0.8, 0.25, 1);
     --border-radius: 12px;
@@ -51,7 +54,12 @@ body {
     overflow-x: hidden;
 }
 
-h1, h2, h3, h4, h5, h6 {
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
     font-family: var(--font-primary);
     font-weight: 700;
     line-height: 1.2;
@@ -88,21 +96,64 @@ img {
     padding: 100px 0;
 }
 
-.bg-light { background-color: var(--color-light); }
-.bg-dark { background-color: var(--color-secondary); color: var(--color-white); }
-.bg-dark h1, .bg-dark h2, .bg-dark h3 { color: var(--color-white); }
-.bg-dark .text-muted { color: #cccccc; }
+.bg-light {
+    background-color: var(--color-light);
+}
 
-.text-center { text-align: center; }
-.text-primary { color: var(--color-primary); }
-.text-dark { color: var(--color-secondary); }
-.text-white { color: var(--color-white); }
-.text-muted { color: var(--color-text-muted); }
-.mt-2 { margin-top: 0.5rem; }
-.mt-3 { margin-top: 1rem; }
-.mt-4 { margin-top: 1.5rem; }
-.mt-5 { margin-top: 3rem; }
-.ml-1 { margin-left: 0.5rem; }
+.bg-dark {
+    background-color: var(--color-secondary);
+    color: var(--color-white);
+}
+
+.bg-dark h1,
+.bg-dark h2,
+.bg-dark h3 {
+    color: var(--color-white);
+}
+
+.bg-dark .text-muted {
+    color: #cccccc;
+}
+
+.text-center {
+    text-align: center;
+}
+
+.text-primary {
+    color: var(--color-primary);
+}
+
+.text-dark {
+    color: var(--color-secondary);
+}
+
+.text-white {
+    color: var(--color-white);
+}
+
+.text-muted {
+    color: var(--color-text-muted);
+}
+
+.mt-2 {
+    margin-top: 0.5rem;
+}
+
+.mt-3 {
+    margin-top: 1rem;
+}
+
+.mt-4 {
+    margin-top: 1.5rem;
+}
+
+.mt-5 {
+    margin-top: 3rem;
+}
+
+.ml-1 {
+    margin-left: 0.5rem;
+}
 
 .lead-text {
     font-size: 1.25rem;
@@ -128,7 +179,10 @@ img {
     margin: 0 auto;
     border-radius: 2px;
 }
-.heading-underline.bg-primary { background-color: var(--color-primary); }
+
+.heading-underline.bg-primary {
+    background-color: var(--color-primary);
+}
 
 
 /* BOTTONI */
@@ -168,9 +222,21 @@ img {
     color: white;
 }
 
-.btn-large { padding: 15px 40px; font-size: 1.1rem; border-radius: 40px; }
-.btn-small { padding: 10px 20px; font-size: 0.9rem; }
-.btn-full { display: block; width: 100%; }
+.btn-large {
+    padding: 15px 40px;
+    font-size: 1.1rem;
+    border-radius: 40px;
+}
+
+.btn-small {
+    padding: 10px 20px;
+    font-size: 0.9rem;
+}
+
+.btn-full {
+    display: block;
+    width: 100%;
+}
 
 /* =========================================================================
    3. HEADER E NAVIGAZIONE
@@ -183,9 +249,10 @@ header {
     z-index: 1000;
     padding: 20px 0;
     transition: var(--transition-fast);
-    background-color: rgba(26, 26, 26, 0.4); /* Glassmorphism leggero iniziale */
+    background-color: rgba(26, 26, 26, 0.4);
+    /* Glassmorphism leggero iniziale */
     backdrop-filter: blur(10px);
-    border-bottom: 1px solid rgba(255,255,255,0.1);
+    border-bottom: 1px solid rgba(255, 255, 255, 0.1);
 }
 
 header.scrolled {
@@ -202,7 +269,7 @@ header.scrolled {
 }
 
 .logo-link img {
-    height: 45px;
+    height: 75px;
     object-fit: contain;
     transition: var(--transition-fast);
 }
@@ -313,7 +380,8 @@ header.scrolled {
     background-color: var(--color-secondary);
     background-size: cover;
     background-position: center;
-    background-attachment: fixed; /* Effetto parallasse leggero */
+    background-attachment: fixed;
+    /* Effetto parallasse leggero */
 }
 
 .hero-overlay {
@@ -323,7 +391,7 @@ header.scrolled {
     width: 100%;
     height: 100%;
     /* Gradiente scuro per far risaltare il testo */
-    background: linear-gradient(to right, rgba(0,0,0,0.8) 0%, rgba(0,0,0,0.4) 100%);
+    background: linear-gradient(to right, rgba(0, 0, 0, 0.8) 0%, rgba(0, 0, 0, 0.4) 100%);
     z-index: 1;
 }
 
@@ -354,8 +422,14 @@ header.scrolled {
     opacity: 0;
     transform: translateY(30px);
 }
-.delay-1 { animation-delay: 0.2s; }
-.delay-2 { animation-delay: 0.4s; }
+
+.delay-1 {
+    animation-delay: 0.2s;
+}
+
+.delay-2 {
+    animation-delay: 0.4s;
+}
 
 @keyframes fadeInUp {
     to {
@@ -380,7 +454,7 @@ header.scrolled {
     text-align: center;
     box-shadow: var(--shadow-sm);
     transition: var(--transition-smooth);
-    border: 1px solid rgba(0,0,0,0.05);
+    border: 1px solid rgba(0, 0, 0, 0.05);
 }
 
 .feature-card:hover {
@@ -447,8 +521,9 @@ header.scrolled {
 .portfolio-overlay {
     position: absolute;
     inset: 0;
-    background: linear-gradient(to top, rgba(0,0,0,0.85) 0%, rgba(0,0,0,0.4) 40%, transparent 100%);
-    opacity: 1; /* Modificato: sempre visibile, non più solo in hover */
+    background: linear-gradient(to top, rgba(0, 0, 0, 0.85) 0%, rgba(0, 0, 0, 0.4) 40%, transparent 100%);
+    opacity: 1;
+    /* Modificato: sempre visibile, non più solo in hover */
     transition: var(--transition-smooth);
     display: flex;
     align-items: flex-end;
@@ -456,7 +531,8 @@ header.scrolled {
 }
 
 .portfolio-info {
-    transform: translateY(0); /* Modificato: sempre visibile al posto giusto */
+    transform: translateY(0);
+    /* Modificato: sempre visibile al posto giusto */
     transition: var(--transition-smooth);
     width: 100%;
 }
@@ -465,34 +541,38 @@ header.scrolled {
     color: var(--color-primary);
     font-size: 1.5rem;
     margin-bottom: 5px;
-    text-shadow: 0 2px 4px rgba(0,0,0,0.5);
+    text-shadow: 0 2px 4px rgba(0, 0, 0, 0.5);
 }
 
 .portfolio-info p {
     color: var(--color-white);
     font-size: 1rem;
     opacity: 0.95;
-    text-shadow: 0 1px 3px rgba(0,0,0,0.5);
+    text-shadow: 0 1px 3px rgba(0, 0, 0, 0.5);
 }
 
 .portfolio-item:hover img {
-    transform: scale(1.05); /* Zoom leggero al passaggio del mouse */
+    transform: scale(1.05);
+    /* Zoom leggero al passaggio del mouse */
 }
 
 /* =========================================================================
    7. PRIMA / DOPO SLIDER & CAROSELLO
    ========================================================================= */
 .comparison-container {
-    max-width: 900px;
+    max-width: 650px;
     margin: 0 auto;
     position: relative;
-    padding: 0 40px; /* Spazio per i bottoni laterali */
+    padding: 0 40px;
+    /* Spazio per i bottoni laterali */
 }
 
 .image-comparison {
     position: relative;
-    height: 500px; /* Altezza fissa o statica */
     width: 100%;
+    aspect-ratio: 3 / 4;
+    height: auto;
+    max-height: 80vh;
     overflow: hidden;
     border-radius: var(--border-radius);
     box-shadow: var(--shadow-lg);
@@ -503,13 +583,15 @@ header.scrolled {
     position: absolute;
     width: 100%;
     height: 100%;
-    object-fit: cover; /* Assicura che le foto riempiano tutto e siano allineate */
+    object-fit: cover;
+    /* Assicura che le foto riempiano tutto e siano allineate */
     object-position: center center;
 }
 
 .img-comp-overlay {
     position: absolute;
-    width: 50%; /* Modificato tramite JS */
+    width: 50%;
+    /* Modificato tramite JS */
     height: 100%;
     overflow: hidden;
     top: 0;
@@ -521,7 +603,8 @@ header.scrolled {
 /* L'immagine dentro l'overlay PRIMA deve avere larghezza del contenitore padre, non dell'overlay stesso! */
 .img-comp-overlay img {
     width: auto;
-    min-width: 100%; /* Ma applicherà la larghezza in base ai pixel del parent effettivo */
+    min-width: 100%;
+    /* Ma applicherà la larghezza in base ai pixel del parent effettivo */
 }
 
 .img-comp-slider {
@@ -535,12 +618,13 @@ header.scrolled {
     opacity: 1;
     border-radius: 50%;
     top: 50%;
-    left: 50%; /* Modificato tramite JS */
+    left: 50%;
+    /* Modificato tramite JS */
     transform: translate(-50%, -50%);
     display: flex;
     justify-content: center;
     align-items: center;
-    box-shadow: 0 0 20px rgba(0,0,0,0.5);
+    box-shadow: 0 0 20px rgba(0, 0, 0, 0.5);
     transition: background-color 0.3s, transform 0.1s;
 }
 
@@ -554,7 +638,7 @@ header.scrolled {
 }
 
 .comparison-desc {
-    color: rgba(255,255,255,0.7);
+    color: rgba(255, 255, 255, 0.7);
     font-style: italic;
     min-height: 24px;
 }
@@ -565,7 +649,8 @@ header.scrolled {
     max-width: none;
     height: 100%;
     object-fit: cover;
-    object-position: left center; /* Per mantenere l'immagine allineata a sinistra */
+    object-position: left center;
+    /* Per mantenere l'immagine allineata a sinistra */
 }
 
 /* Stili Bottoni Carosello */
@@ -593,8 +678,13 @@ header.scrolled {
     transform: translateY(-50%) scale(1.1);
 }
 
-.carousel-btn.prev-btn { left: 0; }
-.carousel-btn.next-btn { right: 0; }
+.carousel-btn.prev-btn {
+    left: 0;
+}
+
+.carousel-btn.next-btn {
+    right: 0;
+}
 
 /* =========================================================================
    8. LIGHTBOX / MODAL GALLERIA
@@ -605,13 +695,16 @@ header.scrolled {
     left: 0;
     width: 100%;
     height: 100%;
-    background-color: rgba(0,0,0,0.95);
+    background-color: rgba(0, 0, 0, 0.95);
     z-index: 9999;
-    display: flex; /* Mantiene la struttura flex */
+    display: flex;
+    /* Mantiene la struttura flex */
     justify-content: center;
     align-items: center;
-    opacity: 0;           /* Nasconde l'opacità */
-    visibility: hidden;   /* Impedisce i click quando nascosto */
+    opacity: 0;
+    /* Nasconde l'opacità */
+    visibility: hidden;
+    /* Impedisce i click quando nascosto */
     transition: all 0.3s ease;
 }
 
@@ -663,7 +756,7 @@ header.scrolled {
     position: absolute;
     top: 50%;
     transform: translateY(-50%);
-    background: rgba(255,255,255,0.2);
+    background: rgba(255, 255, 255, 0.2);
     color: white;
     border: none;
     width: 50px;
@@ -677,8 +770,13 @@ header.scrolled {
     background: var(--color-primary);
 }
 
-.modal-btn.prev-btn { left: 10px; }
-.modal-btn.next-btn { right: 10px; }
+.modal-btn.prev-btn {
+    left: 10px;
+}
+
+.modal-btn.next-btn {
+    right: 10px;
+}
 
 .modal-info {
     background-color: white;
@@ -687,9 +785,19 @@ header.scrolled {
     text-align: center;
 }
 
-.modal-info h3 { margin-bottom: 5px; }
-.modal-info p { color: var(--color-text-muted); margin-bottom: 10px; }
-.modal-counter { font-weight: bold; color: var(--color-primary); }
+.modal-info h3 {
+    margin-bottom: 5px;
+}
+
+.modal-info p {
+    color: var(--color-text-muted);
+    margin-bottom: 10px;
+}
+
+.modal-counter {
+    font-weight: bold;
+    color: var(--color-primary);
+}
 
 /* =========================================================================
    9. FORMS E CONTATTI
@@ -730,7 +838,8 @@ header.scrolled {
     font-family: var(--font-primary);
 }
 
-.contact-list li span, .contact-list li a {
+.contact-list li span,
+.contact-list li a {
     color: var(--color-text-muted);
 }
 
@@ -757,7 +866,8 @@ label {
     color: var(--color-secondary);
 }
 
-input, textarea {
+input,
+textarea {
     width: 100%;
     padding: 15px;
     border: 1px solid #ddd;
@@ -768,7 +878,8 @@ input, textarea {
     transition: var(--transition-fast);
 }
 
-input:focus, textarea:focus {
+input:focus,
+textarea:focus {
     outline: none;
     border-color: var(--color-primary);
     background-color: var(--color-white);
@@ -780,7 +891,7 @@ input:focus, textarea:focus {
    ========================================================================= */
 .main-footer {
     background-color: var(--color-dark);
-    color: rgba(255,255,255,0.6);
+    color: rgba(255, 255, 255, 0.6);
     padding: 30px 0;
     font-size: 0.9rem;
 }
@@ -790,21 +901,49 @@ input:focus, textarea:focus {
    10. MEDIA QUERIES (RESPONSIVE)
    ========================================================================= */
 @media (max-width: 992px) {
-    .nav-links { display: none; }
-    .mobile-menu-icon { display: block; }
-    
-    .hero-content h1 { font-size: 3rem; }
-    .contact-wrapper { grid-template-columns: 1fr; }
-    
-    .image-comparison { height: 400px; }
+    .nav-links {
+        display: none;
+    }
+
+    .mobile-menu-icon {
+        display: block;
+    }
+
+    .hero-content h1 {
+        font-size: 3rem;
+    }
+
+    .contact-wrapper {
+        grid-template-columns: 1fr;
+    }
+
+    .image-comparison {
+        height: 400px;
+    }
 }
 
 @media (max-width: 768px) {
-    .section { padding: 60px 0; }
-    .hero-content h1 { font-size: 2.5rem; }
-    .hero-content p { font-size: 1.2rem; }
-    .section-heading h2 { font-size: 2rem; }
-    
-    .grid-2 { grid-template-columns: 1fr; }
-    .image-comparison { height: 300px; }
+    .section {
+        padding: 60px 0;
+    }
+
+    .hero-content h1 {
+        font-size: 2.5rem;
+    }
+
+    .hero-content p {
+        font-size: 1.2rem;
+    }
+
+    .section-heading h2 {
+        font-size: 2rem;
+    }
+
+    .grid-2 {
+        grid-template-columns: 1fr;
+    }
+
+    .image-comparison {
+        height: 300px;
+    }
 }
